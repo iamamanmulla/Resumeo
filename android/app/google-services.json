@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "1068024664414",
+    "project_id": "resumeo-app",
+    "storage_bucket": "resumeo-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1068024664414:android:499243ebd1d23594fa7fcf",
+        "android_client_info": {
+          "package_name": "com.example.resumeo"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1068024664414-iftko992279ehdklmu9eqc2934279u4d.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBF6H8PzNJK-bBy8jHR5XSzrLBjf1bl2vE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1068024664414-iftko992279ehdklmu9eqc2934279u4d.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1068024664414-dinb5p6fe78aaqd09ualfjhpudag6n4m.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.resumeo"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
