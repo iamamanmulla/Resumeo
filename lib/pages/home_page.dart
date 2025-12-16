@@ -3,6 +3,7 @@ import 'package:firebase_auth/firebase_auth.dart';
 import 'package:resumeo/pages/login_page.dart';
 import 'package:resumeo/services/auth_service.dart';
 import 'package:resumeo/pages/resume_editor_page.dart';
+import 'package:resumeo/pages/ai_resume_page.dart';
 
 class HomePage extends StatelessWidget {
   const HomePage({super.key});
@@ -41,6 +42,15 @@ class HomePage extends StatelessWidget {
                   Text("Name: ${user.displayName ?? 'User'}"),
                   Text("Email: ${user.email ?? 'N/A'}"),
                   const SizedBox(height: 30),
+                  ElevatedButton(
+                    onPressed: () {
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(builder: (_) => const AIResumePage()),
+                      );
+                    },
+                    child: const Text('Generate Resume with AI'),
+                  ),
                   ElevatedButton(
                     onPressed: () {
                       Navigator.push(
